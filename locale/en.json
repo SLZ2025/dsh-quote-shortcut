@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quote Shortcut",
+    "description": "Select text in a reply and press Alt+R to insert it as a quote in the composer. Rebind it in Shortcut settings."
+  }
+}
