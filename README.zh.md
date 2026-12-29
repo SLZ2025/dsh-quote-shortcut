@@ -2,6 +2,11 @@
 
 [English](README.md) | 简体中文
 
+按你的界面语言阅读安装与使用说明：
+[English](docs/GUIDE.md) · [简体中文](docs/GUIDE.zh.md) · [日本語](docs/GUIDE.ja.md) ·
+[Español](docs/GUIDE.es.md) · [Français](docs/GUIDE.fr.md) · [Deutsch](docs/GUIDE.de.md) ·
+[Русский](docs/GUIDE.ru.md) · [Português (Brasil)](docs/GUIDE.pt.md)
+
 在 **DeepSeek Harness** 里用快捷键引用选中的回复文本。
 
 DeepSeek Harness 本来就有选中回复文字后的「引用文本」按钮。这个插件把同一个原生动作
@@ -12,10 +17,13 @@ DeepSeek Harness 本来就有选中回复文字后的「引用文本」按钮。
 
 npm 包名是 `dsh-quote-shortcut`。
 
-在 DeepSeek Harness 打开 **插件** 页面，安装 `dsh-quote-shortcut@0.1.0`。如果安装后
+在 DeepSeek Harness 打开 **插件** 页面，安装 `dsh-quote-shortcut@0.2.0`。如果安装后
 客户端部分还没生效，刷新一次页面即可。
 
 本地开发时，把本目录的绝对路径交给插件安装器，不要写 npm 包名。
+
+**升级：** 安装 `0.2.0`；如果新版没有立即生效，刷新一次页面。插件页展示的安装说明会
+跟随 DSH 当前界面语言，没有对应语言时回退英文。引用按钮、`Alt+R` 命令和已保存的改键不受影响。
 
 ## 使用
 
@@ -67,7 +75,7 @@ npm pack --dry-run
 ```
 
 测试覆盖快捷键注册、各平台默认值、弹窗放行、桥接组件生命周期、引用插入、插入被拒、
-空选区、卸载清理和发布包元数据。
+空选区、卸载清理、发布包元数据，以及按 DSH 语言解析的本地化说明。
 
 ## 许可证
 

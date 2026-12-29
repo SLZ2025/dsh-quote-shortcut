@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Atajo para citar",
+    "description": "Selecciona texto en una respuesta y pulsa Alt+R para insertarlo como cita en el cuadro de mensaje. Puedes cambiar el atajo en Ajustes → Atajos de teclado.",
+    "detail": "docs/GUIDE.es.md"
+  }
+}

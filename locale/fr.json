@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Raccourci de citation",
+    "description": "Sélectionnez du texte dans une réponse et appuyez sur Alt+R pour l’insérer comme citation dans le champ de saisie. Modifiez le raccourci dans les paramètres.",
+    "detail": "docs/GUIDE.fr.md"
+  }
+}

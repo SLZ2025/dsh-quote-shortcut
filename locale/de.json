@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Zitat per Tastenkürzel",
+    "description": "Text in einer Antwort markieren und Alt+R drücken, um ihn als Zitat in das Eingabefeld einzufügen. Die Tastenkombination lässt sich in den Einstellungen ändern.",
+    "detail": "docs/GUIDE.de.md"
+  }
+}

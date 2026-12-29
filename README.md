@@ -2,6 +2,11 @@
 
 English | [简体中文](README.zh.md)
 
+Read the installation and usage guide in your language:
+[English](docs/GUIDE.md) · [简体中文](docs/GUIDE.zh.md) · [日本語](docs/GUIDE.ja.md) ·
+[Español](docs/GUIDE.es.md) · [Français](docs/GUIDE.fr.md) · [Deutsch](docs/GUIDE.de.md) ·
+[Русский](docs/GUIDE.ru.md) · [Português (Brasil)](docs/GUIDE.pt.md)
+
 Quote selected reply text with a keyboard shortcut in **DeepSeek Harness**.
 
 DeepSeek Harness already shows **Quote text** when you select text in a reply.
@@ -14,11 +19,16 @@ or retyping.
 The package is published on npm as `dsh-quote-shortcut`.
 
 Open **Plugins** in DeepSeek Harness and install the bundle
-`dsh-quote-shortcut@0.1.0`. If the client half is not active immediately,
+`dsh-quote-shortcut@0.2.0`. If the client half is not active immediately,
 refresh the page once.
 
 For a local checkout, give the plugin installer this directory's absolute path
 instead of the npm package name.
+
+**Upgrading:** install `0.2.0`, then refresh the page once if the new version is
+not active. The installation guide shown in the Plugins page follows the
+current DSH interface language and falls back to English. The quote button,
+`Alt+R` command, and saved shortcut bindings are unchanged.
 
 ## Use
 
@@ -79,7 +89,7 @@ npm pack --dry-run
 
 The smoke suite covers command registration, platform defaults, modal
 pass-through, bridge lifecycle, quote insertion, refused insertion, null
-selection, cleanup, and package metadata.
+selection, cleanup, package metadata, and localized `meta.detail` guides.
 
 ## License
 

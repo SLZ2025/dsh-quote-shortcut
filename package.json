@@ -1,6 +1,6 @@
 {
   "name": "dsh-quote-shortcut",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Quote selected reply text with a configurable keyboard shortcut in DeepSeek Harness.",
   "license": "MIT",
   "author": "SLZ2025 (https://github.com/SLZ2025)",
@@ -47,7 +47,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "test": "node test/client-smoke.mjs && node test/package-smoke.mjs"
+    "test": "node test/client-smoke.mjs && node test/package-smoke.mjs && node test/locale-docs.mjs"
   },
   "dsh": {
     "bundle": {

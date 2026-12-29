@@ -24,8 +24,14 @@ for (const target of ['./index.js', './client.js', './icon.svg']) {
   assert.ok(pkg.files.includes(target.slice(2)), `${target} is not packed`)
 }
 assert.ok(pkg.files.includes('LICENSE'))
-for (const locale of ['en.json', 'zh.json']) {
-  assert.ok(fs.existsSync(path.join(root, 'locale', locale)), `missing locale/${locale}`)
+const languages = ['zh', 'en', 'ja', 'es', 'fr', 'de', 'ru', 'pt']
+for (const language of languages) {
+  const localeFile = path.join(root, 'locale', `${language}.json`)
+  assert.ok(fs.existsSync(localeFile), `missing locale/${language}.json`)
+  const locale = JSON.parse(fs.readFileSync(localeFile, 'utf8'))
+  const guide = language === 'en' ? 'docs/GUIDE.md' : `docs/GUIDE.${language}.md`
+  assert.equal(locale.meta?.detail, guide, `${language} must show its localized guide`)
+  assert.ok(fs.existsSync(path.join(root, guide)), `missing ${guide}`)
 }
 assert.ok(fs.existsSync(path.join(root, 'docs', 'DETAIL.md')))
 assert.ok(fs.statSync(path.join(root, 'icon.svg')).size <= 256 * 1024)
@@ -33,4 +39,4 @@ assert.ok(fs.existsSync(path.join(root, 'README.md')))
 assert.ok(fs.existsSync(path.join(root, 'README.zh.md')))
 assert.ok(fs.existsSync(path.join(root, 'LICENSE')))
 
-console.log('PASS: package metadata, exports, packed files, and icon size')
+console.log(`PASS: package metadata, exports, packed files, icon size, and ${languages.length} localized guides`)
